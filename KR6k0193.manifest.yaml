@@ -1,0 +1,56 @@
+canonical_identifier: bkk:krp/KR6k0193/v1
+canonical_location: https://kanripo.org/bkk/KR6k0193/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 菩薩戒本宗要
+  identifiers:
+    alt_id:
+    - T45n1906
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T45/T45n1906.xml
+    old_id: T45n1906
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 甲
+  label: 甲
+  source_xml_id: wit1
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0193_000.yaml, hash: 'sha256:606d71f6f81269ffdbe609c791bdf10ae6fdcebbe79c31c7e6648ead61418c0a'}
+  - {seq: 1, filename: KR6k0193_001.yaml, hash: 'sha256:c67fe1099fbd245ed7ee02c598739a8c2b2d4e8b6377d16d82f5b0f463fa54f2'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6k0193_000.markers.yaml, hash: 'sha256:9dfae178d05e13236beb3ea16a4c54d0324878818f3cc5e2d4dc98263d7db6a0'}
+  - {seq: 1, role: markers, filename: assets/KR6k0193_001.markers.yaml, hash: 'sha256:d703b34a5984acded8fa7869c47a7a8541edb1380f33ab29551cde06b610dd13'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6k0193_T_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 大賢法師義記序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0193_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 4005
+  label: 菩薩戒本宗要一卷
+  type: juan
+  level: 1
+hash: sha256:5f6794cd99842ef98ad09d83878fcbcffc8e3a96f90c28dda7b7662c0a9c0084
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
