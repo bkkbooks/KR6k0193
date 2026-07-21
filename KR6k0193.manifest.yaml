@@ -24,17 +24,17 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6k0193_000.yaml, hash: 'sha256:905c8fb4e0bc93f3b31e79066fd0a23f6b5e084c29dd18f757405f59d9675731'}
+  - {seq: 0, filename: KR6k0193_000.yaml, hash: 'sha256:603d1fa8689c32ca9b898d7ea05c75ee4625724504ae0c1cc0af4b4dda791c48'}
   - {seq: 1, filename: KR6k0193_001.yaml, hash: 'sha256:818d5b36bc3c866940e4191a23cdc726b34215eef5e524a251ccb54fca6bec1a'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6k0193_000.markers.yaml, hash: 'sha256:c662e3cda8f029c596b14963f8d6eb7383133fffa7b595b75821f3e22c9a70ad'}
+  - {seq: 0, role: markers, filename: assets/KR6k0193_000.markers.yaml, hash: 'sha256:f46d287699bfba85343804ae594196d2cfd363bb85cdf73f72c6e6ab464e440b'}
   - {seq: 1, role: markers, filename: assets/KR6k0193_001.markers.yaml, hash: 'sha256:57e76bb63a6de4b32e8928d51abeeb188e49c860d775b3a083a89522e1ca537d'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6k0193_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 大賢法師義記序
@@ -50,7 +50,7 @@ table_of_contents:
   label: 菩薩戒本宗要一卷
   type: juan
   level: 1
-hash: sha256:6b387545947440a32b9d4813c76f4f1834966e2cf35f38202bc96b38d27ace01
+hash: sha256:c37b8e4e479d74494f231a10d33bc514aa5e6037d93bdb1593a8b6c291407a9c
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
